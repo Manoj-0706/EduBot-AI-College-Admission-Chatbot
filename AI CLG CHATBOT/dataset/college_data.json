@@ -1,0 +1,79 @@
+{
+  "college_name": "VIT Universities",
+
+  "campuses": {
+    "VIT Vellore": {
+      "location": "Vellore, Tamil Nadu",
+      "courses": [
+        {
+          "name": "B.Tech CSE",
+          "duration": "4 Years",
+          "fee": "₹1.73 Lakhs - ₹4.00 Lakhs per year",
+          "eligibility": "10+2 PCM + VITEEE"
+        },
+        {
+          "name": "B.Tech CSE Data Science",
+          "duration": "4 Years",
+          "fee": "₹1.95 Lakhs - ₹4.50 Lakhs per year",
+          "eligibility": "10+2 PCM + VITEEE"
+        },
+        {
+          "name": "B.Tech AI & ML",
+          "duration": "4 Years",
+          "fee": "₹1.95 Lakhs - ₹4.50 Lakhs per year",
+          "eligibility": "10+2 PCM + VITEEE"
+        }
+      ],
+
+      "hostel_fee": "₹80,000 - ₹1,50,000 per year",
+
+      "scholarships": [
+        "GV School Development Programme",
+        "Merit Scholarships",
+        "VITEEE Rank Scholarships"
+      ]
+    },
+
+    "VIT-AP": {
+      "location": "Amaravati, Andhra Pradesh",
+
+      "courses": [
+        {
+          "name": "B.Tech CSE",
+          "duration": "4 Years",
+          "fee": "₹1.95 Lakhs per year",
+          "eligibility": "Intermediate MPC + VITEEE/AP EAPCET"
+        },
+
+        {
+          "name": "B.Tech CSE Data Analytics",
+          "duration": "4 Years",
+          "fee": "₹1.95 Lakhs per year",
+          "eligibility": "Intermediate MPC + VITEEE/AP EAPCET"
+        },
+
+        {
+          "name": "B.Tech AI & ML",
+          "duration": "4 Years",
+          "fee": "₹1.95 Lakhs per year",
+          "eligibility": "Intermediate MPC + VITEEE/AP EAPCET"
+        },
+
+        {
+          "name": "B.Tech Cyber Security",
+          "duration": "4 Years",
+          "fee": "₹1.95 Lakhs per year",
+          "eligibility": "Intermediate MPC + VITEEE/AP EAPCET"
+        }
+      ],
+
+      "hostel_fee": "₹90,000 - ₹1,40,000 per year",
+
+      "scholarships": [
+        "Merit Scholarship",
+        "Sports Scholarship",
+        "Need Based Scholarship"
+      ]
+    }
+  }
+}

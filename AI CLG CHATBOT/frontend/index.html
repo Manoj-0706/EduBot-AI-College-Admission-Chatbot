@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI-powered College Admission Assistant — get instant answers about admissions, courses, fees, eligibility, hostels, and scholarships.">
+    <title>EduBot — College Admission Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Animated background orbs -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+
+    <div class="app-wrapper">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-logo">
+                <div class="logo-icon">🎓</div>
+                <span class="logo-text">EduBot</span>
+            </div>
+
+            <div class="sidebar-section">
+                <p class="sidebar-label">Ask me about</p>
+                <ul class="topic-list">
+                    <li class="topic-item" onclick="insertTopic('What are the admission requirements?')">
+                        <span class="topic-icon">📋</span> Admissions
+                    </li>
+                    <li class="topic-item" onclick="insertTopic('What courses are available?')">
+                        <span class="topic-icon">📚</span> Courses
+                    </li>
+                    <li class="topic-item" onclick="insertTopic('What are the fee structures?')">
+                        <span class="topic-icon">💰</span> Fees
+                    </li>
+                    <li class="topic-item" onclick="insertTopic('What are the eligibility criteria?')">
+                        <span class="topic-icon">✅</span> Eligibility
+                    </li>
+                    <li class="topic-item" onclick="insertTopic('Tell me about hostel facilities.')">
+                        <span class="topic-icon">🏠</span> Hostel
+                    </li>
+                    <li class="topic-item" onclick="insertTopic('What scholarships are available?')">
+                        <span class="topic-icon">🏆</span> Scholarships
+                    </li>
+                </ul>
+            </div>
+
+            <div class="sidebar-footer">
+                <div class="status-badge">
+                    <span class="status-dot"></span>
+                    AI Online
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main chat area -->
+        <main class="chat-main">
+
+            <!-- Header -->
+            <header class="chat-header">
+                <div class="header-info">
+                    <div class="bot-avatar">
+                        <span>🤖</span>
+                    </div>
+                    <div>
+                        <h1 class="header-title">College Admission Assistant</h1>
+                        <p class="header-subtitle">Powered by Gemini 2.5 Flash · Always here to help</p>
+                    </div>
+                </div>
+                <button class="clear-btn" id="clearBtn" onclick="clearChat()">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="3 6 5 6 21 6"></polyline>
+                        <path d="M19 6l-1 14H6L5 6"></path>
+                        <path d="M10 11v6M14 11v6"></path>
+                        <path d="M9 6V4h6v2"></path>
+                    </svg>
+                    Clear Chat
+                </button>
+            </header>
+
+            <!-- Chat messages -->
+            <div id="chat-box" class="chat-box">
+                <!-- Welcome message -->
+                <div class="message bot-message welcome-message">
+                    <div class="message-avatar bot-avatar-sm">🤖</div>
+                    <div class="message-content">
+                        <div class="message-bubble">
+                            <p>👋 Hello! I'm your <strong>College Admission Assistant</strong>.</p>
+                            <p style="margin-top:8px;">I can help you with information about:</p>
+                            <div class="welcome-tags">
+                                <span class="tag">📋 Admissions</span>
+                                <span class="tag">📚 Courses</span>
+                                <span class="tag">💰 Fees</span>
+                                <span class="tag">✅ Eligibility</span>
+                                <span class="tag">🏠 Hostel</span>
+                                <span class="tag">🏆 Scholarships</span>
+                            </div>
+                            <p style="margin-top:10px;">What would you like to know? 😊</p>
+                        </div>
+                        <span class="message-time">Just now</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input area -->
+            <div class="input-area">
+                <div class="input-wrapper">
+                    <input
+                        type="text"
+                        id="userInput"
+                        class="chat-input"
+                        placeholder="Ask about admissions, fees, courses..."
+                        autocomplete="off"
+                        onkeydown="handleKey(event)"
+                    >
+                    <button id="sendBtn" class="send-btn" onclick="sendMessage()">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </div>
+                <p class="input-hint">Press <kbd>Enter</kbd> to send · Powered by Gemini AI</p>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "college_name": "ABC Engineering College",
+
+  "courses": [
+    {
+      "name": "B.Tech CSE",
+      "fees": "120000",
+      "duration": "4 Years",
+      "eligibility": "Intermediate MPC"
+    },
+
+    {
+      "name": "BCA",
+      "fees": "60000",
+      "duration": "3 Years",
+      "eligibility": "Intermediate"
+    }
+  ]
+}
